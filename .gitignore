@@ -1,0 +1,21 @@
+# Секреты - никогда не выкладывать!
+.env
+.env.*
+!.env.example
+google_key.json
+
+# Личные данные (доход, исполнители, цены, состояние)
+*.log
+earnings.json
+workers.json
+prices_data.json
+state.json
+*_state.json
+announce_published.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/

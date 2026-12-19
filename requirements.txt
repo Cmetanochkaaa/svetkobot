@@ -1,0 +1,7 @@
+discord.py>=2.3
+# gspread <6 обязательно: в 6.x убрали поддержку oauth2client, на которой держится config.py
+gspread>=5.10,<6
+oauth2client>=4.1
+python-dotenv>=1.0
+# Pillow нужен в рантайме: баннеры тикетов/объявлений/honeypot рисуются через PIL
+Pillow>=10.0
